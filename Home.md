@@ -1,1 +1,2 @@
-Welcome to the Java_Applications wiki!
+
+# [GuessingGameGUI](https://github.com/Brady31027/Java_Applications/wiki/GuessGUIGame)
